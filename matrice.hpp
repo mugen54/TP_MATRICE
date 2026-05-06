@@ -13,6 +13,7 @@ public:
     friend Matrice operator*(int a, Matrice &b);
     Matrice transposition();
     friend Matrice operator*(Matrice &b, int a);
+    Matrice operator=(const Matrice &a);
     void affichage() const;
     int &operator()(const int i, const int j);
     friend std::ostream &operator<<(std::ostream &s, const Matrice &m);
